@@ -14,7 +14,6 @@ void task_led(void *argument)
 {
 	(void)argument;
 
-	led_init();
 
 	for (;;)
 	{
